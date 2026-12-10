@@ -296,7 +296,7 @@ public class NeighborhoodGenerator {
                     for (int y = 0; y < 5; y++) {
                         boolean window = (y == 2 && (x == 2 || x == 8 || z == 3 || z == 4));
                         level.setBlock(corner.offset(x, y, z),
-                                (window ? Blocks.GLASS : Blocks.WHITE_CONCRETE).defaultBlockState(), 2);
+                         (window ? Blocks.GLASS : Blocks.QUARTZ_BLOCK).defaultBlockState(), 2);
                     }
                 }
             }
@@ -314,7 +314,7 @@ public class NeighborhoodGenerator {
         level.setBlock(corner.offset(5, 1, 7), Blocks.AIR.defaultBlockState(), 2);
         level.setBlock(corner.offset(2, 0, 2), Blocks.CRAFTING_TABLE.defaultBlockState(), 2);
         level.setBlock(corner.offset(3, 0, 2), Blocks.FURNACE.defaultBlockState(), 2);
-        level.setBlock(corner.offset(8, 0, 2), Blocks.RED_BED.defaultBlockState(), 2);
+        level.setBlock(corner.offset(8, 0, 2), Blocks.CHEST.defaultBlockState(), 2);
         level.setBlock(corner.offset(5, 3, 4), Blocks.LANTERN.defaultBlockState(), 2);
 
         Villager villager = EntityTypes.VILLAGER.create(level, EntitySpawnReason.STRUCTURE);
