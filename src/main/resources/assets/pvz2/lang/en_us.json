@@ -1,0 +1,18 @@
+{
+  "itemGroup.pvz2.main": "Plants vs. Zombies 2",
+  "item.pvz2.sun": "Sun",
+  "item.pvz2.daves_pot": "Crazy Dave's Pot",
+  "item.pvz2.pea_projectile": "Pea",
+  "item.pvz2.seed_sunflower": "Seed: Sunflower",
+  "item.pvz2.seed_peashooter": "Seed: Peashooter",
+  "item.pvz2.seed_repeater": "Seed: Repeater",
+  "item.pvz2.seed_wallnut": "Seed: Wall-nut",
+  "item.pvz2.seed_cherry_bomb": "Seed: Cherry Bomb",
+  "item.pvz2.seed_snow_pea": "Seed: Snow Pea",
+  "item.pvz2.seed_puff_shroom": "Seed: Puff-shroom",
+  "item.pvz2.seed_kernel_pult": "Seed: Kernel-pult",
+  "item.pvz2.seed_snapdragon": "Seed: Snapdragon (PvZ 2)",
+  "item.pvz2.seed_bloomerang": "Seed: Bloomerang (PvZ 2)",
+  "message.pvz2.welcome_subtitle": "WELCOME! GRAB THE SEEDS FROM THE CHEST AND START PLANTING (45s prep time)",
+  "message.pvz2.not_enough_sun": "You need %s sun to plant this!"
+}

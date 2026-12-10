@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "pvz2",
+  "version": "${version}",
+  "name": "Plantas vs Zombies 2",
+  "description": "Vecindario de Dave, campaña de Día/Noche/Piscina/Tejado, Supervivencia Infinita, Desierto PvZ 2 y modelos 3D inspirados en los diseños originales.",
+  "authors": [
+    "Gemini Mod Forge"
+  ],
+  "license": "MIT",
+  "icon": "assets/pvz2/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.pvz2mod.Pvz2Mod"
+    ],
+    "client": [
+      "com.pvz2mod.client.Pvz2Client"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
